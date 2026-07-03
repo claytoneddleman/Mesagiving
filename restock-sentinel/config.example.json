@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "defaultIntervalSeconds": 10,
+    "maxConcurrentCheckouts": 1,
+    "maxOrdersPerSession": 3,
+    "maxSpendPerSession": 500,
+    "cooldownSeconds": 120,
+    "discordWebhookUrl": "",
+    "headless": false,
+    "userDataDir": "./data/profile",
+    "dataDir": "./data"
+  },
+  "products": [
+    {
+      "id": "tgt-151-etb",
+      "name": "Pokemon 151 Elite Trainer Box (Target)",
+      "url": "https://www.target.com/p/pokemon-trading-card-game-scarlet-violet-151-elite-trainer-box/-/A-88897904",
+      "adapter": "target",
+      "intervalSeconds": 10,
+      "maxPrice": 60,
+      "mode": "auto",
+      "finalStep": "review",
+      "enabled": true
+    },
+    {
+      "id": "wm-prismatic",
+      "name": "Prismatic Evolutions Booster Bundle (Walmart)",
+      "url": "https://www.walmart.com/ip/Pokemon-TCG-Prismatic-Evolutions-Booster-Bundle/14009100674",
+      "adapter": "walmart",
+      "intervalSeconds": 20,
+      "maxPrice": 45,
+      "mode": "alert",
+      "enabled": true
+    }
+  ]
+}

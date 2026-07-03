@@ -1,0 +1,22 @@
+{
+  "name": "restock-sentinel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal multi-product restock monitor + checkout assistant (Playwright, headed, persistent profile)",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "tsx src/index.ts start",
+    "status": "tsx src/index.ts status",
+    "kill": "tsx src/index.ts kill",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

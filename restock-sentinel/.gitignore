@@ -1,0 +1,5 @@
+# Runtime data: browser profile (contains your logged-in sessions!), state,
+# logs, screenshots. Never commit any of it.
+data/
+node_modules/
+config.json
