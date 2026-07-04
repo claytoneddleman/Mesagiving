@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "TCG Auto-Checkout",
+  "version": "0.1.0",
+  "description": "Personal-use checkout assistant for Pokemon Center, Target, and Walmart. Pauses and notifies on any human verification challenge or waiting room.",
+  "permissions": ["storage", "notifications", "scripting", "activeTab"],
+  "host_permissions": [
+    "https://www.pokemoncenter.com/*",
+    "https://www.target.com/*",
+    "https://www.walmart.com/*",
+    "https://*.queue-it.net/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "TCG Auto-Checkout"
+  },
+  "options_page": "options/options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.pokemoncenter.com/*",
+        "https://www.target.com/*",
+        "https://www.walmart.com/*",
+        "https://*.queue-it.net/*"
+      ],
+      "js": ["content/engine.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

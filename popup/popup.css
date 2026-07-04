@@ -1,0 +1,86 @@
+:root {
+  --green: #1a7f37;
+  --gray: #8b949e;
+  --red: #b35900;
+  --bg: #ffffff;
+  --fg: #1f2328;
+  --border: #d0d7de;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  width: 340px;
+  margin: 0;
+  font: 13px/1.45 system-ui, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+header {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+}
+h1 { margin: 0; font-size: 15px; }
+h2 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; color: var(--gray); }
+
+section { padding: 12px 14px; border-bottom: 1px solid var(--border); }
+footer { padding: 10px 14px; }
+
+.hint { display: block; color: var(--gray); font-size: 12px; }
+
+/* Master switch */
+.master-switch { display: flex; align-items: center; gap: 12px; }
+.master-labels #master-state { font-size: 18px; font-weight: 700; }
+.state-on { color: var(--green); }
+.state-off { color: var(--gray); }
+
+.switch { position: relative; display: inline-block; flex-shrink: 0; }
+.switch input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.switch .slider {
+  display: block;
+  width: 64px; height: 32px;
+  background: var(--gray);
+  border-radius: 16px;
+  transition: background 0.15s;
+  pointer-events: none;
+}
+.switch .slider::after {
+  content: "";
+  position: absolute;
+  top: 3px; left: 3px;
+  width: 26px; height: 26px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.15s;
+}
+.switch input:checked + .slider { background: var(--green); }
+.switch input:checked + .slider::after { transform: translateX(32px); }
+.switch input:focus-visible + .slider { outline: 2px solid #0969da; outline-offset: 2px; }
+
+/* Dry run */
+.row { display: flex; gap: 8px; align-items: flex-start; }
+.row input { margin-top: 2px; }
+.banner {
+  margin-top: 8px;
+  padding: 6px 8px;
+  background: #fff8c5;
+  border: 1px solid #d4a72c;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.idle { color: var(--gray); margin: 0; }
+
+.actions button {
+  width: 100%;
+  padding: 8px;
+  font: inherit;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #f6f8fa;
+  cursor: pointer;
+}
+.actions button:disabled { color: var(--gray); cursor: not-allowed; }
+
+footer a { color: #0969da; text-decoration: none; }

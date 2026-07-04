@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>TCG Auto-Checkout</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>TCG Auto-Checkout</h1>
+  </header>
+
+  <section class="master-switch" aria-label="Master switch">
+    <label class="switch switch-large">
+      <input type="checkbox" id="master-toggle" />
+      <span class="slider" aria-hidden="true"></span>
+    </label>
+    <div class="master-labels">
+      <span id="master-state" class="state-off">OFF</span>
+      <span class="hint">Master switch — nothing runs while this is off</span>
+    </div>
+  </section>
+
+  <section class="dry-run" aria-label="Dry run">
+    <label class="row">
+      <input type="checkbox" id="dryrun-toggle" />
+      <span>
+        <strong>Dry run</strong>
+        <span class="hint">Walks the whole flow but never clicks the final
+          place-order button (it gets outlined instead).</span>
+      </span>
+    </label>
+    <div id="dryrun-banner" class="banner" hidden>DRY RUN ON — no real purchases</div>
+  </section>
+
+  <section class="run-panel" aria-label="Live run">
+    <h2>Current run</h2>
+    <p class="idle" id="run-status">Idle — no run in progress.</p>
+    <!-- Live run panel (retailer, step, elapsed, last log line) lands in Phase 7 -->
+  </section>
+
+  <section class="actions">
+    <button id="run-here" disabled title="Available on supported product pages (Phase 4+)">
+      Run checkout on this page
+    </button>
+  </section>
+
+  <footer>
+    <a href="#" id="open-options">Open options</a>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

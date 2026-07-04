@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>TCG Auto-Checkout — Options</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <header>
+    <h1>TCG Auto-Checkout — Options</h1>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="profiles" aria-selected="true">Profiles</button>
+    <button role="tab" data-tab="watchlist" aria-selected="false">Watchlist</button>
+    <button role="tab" data-tab="retailers" aria-selected="false">Retailers</button>
+    <button role="tab" data-tab="settings" aria-selected="false">Settings</button>
+    <button role="tab" data-tab="logs" aria-selected="false">Logs</button>
+  </nav>
+
+  <main>
+    <section id="tab-profiles" role="tabpanel">
+      <h2>Profiles</h2>
+      <p class="placeholder">Profile management (create, edit, import/export,
+        passphrase setup) arrives in Phase 2.</p>
+    </section>
+
+    <section id="tab-watchlist" role="tabpanel" hidden>
+      <h2>Watchlist</h2>
+      <p class="placeholder">Watchlist management (add by product URL, max
+        price, quantity, auto-buy) arrives in Phase 3+.</p>
+    </section>
+
+    <section id="tab-retailers" role="tabpanel" hidden>
+      <h2>Retailers</h2>
+      <p class="placeholder">Per-retailer enable toggles and behavioral notes
+        arrive with each retailer adapter (Phases 4–6).</p>
+    </section>
+
+    <section id="tab-settings" role="tabpanel" hidden>
+      <h2>Settings</h2>
+      <p class="placeholder">Delay ranges, timeouts, notification preferences,
+        and global max price arrive in Phase 3+.</p>
+    </section>
+
+    <section id="tab-logs" role="tabpanel" hidden>
+      <h2>Logs</h2>
+      <p class="placeholder">Run log viewer arrives in Phase 3.</p>
+    </section>
+  </main>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>
